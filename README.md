@@ -3,7 +3,7 @@
 > Research Paper
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18398780.svg)](https://doi.org/10.5281/zenodo.18398780) 
-[![Author](https://img.shields.io/badge/Author-F._Dion%2C_Ph.D.-blue)](https://www.fdion.phd/)
+[![Author](https://img.shields.io/badge/Author-Dion_Fryson%2C_PhD-blue)](https://www.fdion.phd/)
 
 ---
 
@@ -39,7 +39,7 @@ Find the full compilation with [Quantum Mindfulness: Explained (5 book series)](
 ## 📜 Citation
 If you use this work, please cite it as:
 
-> F. Dion, Ph.D. (2025). *Empirical Observation in Contemplative Science*. TUOS Press. (ORCID: 0009-0008-2558-4897). https://doi.org/10.5281/zenodo.18398780
+> Dion Fryson, Ph.D. (2025). *Empirical Observation in Contemplative Science*. TUOS Press. (ORCID: 0009-0008-2558-4897). https://doi.org/10.5281/zenodo.18398780
 
 ---
 

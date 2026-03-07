@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-10-10
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398780
 **Subject:** Consciousness Studies
@@ -160,4 +160,4 @@ The scientific observation of mindfulness has progressed beyond validation of an
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2025). *Empirical Observation in Contemplative Science*. TUOS Press. (ORCID: 0009-0008-2558-4897). https://doi.org/10.5281/zenodo.18398780
+Dion Fryson, Ph.D. (2025). *Empirical Observation in Contemplative Science*. TUOS Press. (ORCID: 0009-0008-2558-4897). https://doi.org/10.5281/zenodo.18398780
